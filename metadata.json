@@ -1,0 +1,5 @@
+{
+  "name": "ゴミ出しカレンダー",
+  "description": "ごみの種類・曜日・第何週・時刻を登録するだけで、「今日・明日に出すごみ」が分かる Web アプリです。",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,56 @@
+:root {
+  --bg: #f4f6f4;
+  --card: #ffffff;
+  --text: #1f2a24;
+  --muted: #5d6b63;
+  --accent: #1f7a4d;
+  --danger: #c0392b;
+  --border: #d5ddd8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.6;
+}
+.app { max-width: 520px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 1.5rem; margin: 8px 0 16px; }
+h2 { font-size: 1.05rem; margin: 0 0 10px; }
+.sub { font-size: 0.85rem; font-weight: normal; color: var(--muted); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+.none { color: var(--muted); margin: 0; }
+.today-list, .rule-list { list-style: none; margin: 0; padding: 0; }
+.today-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 6px 0; }
+.big { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+.time { font-weight: 600; }
+.memo { color: var(--muted); font-size: 0.9rem; }
+form label { display: block; margin-bottom: 12px; font-size: 0.9rem; font-weight: 600; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+select, input[type="text"], input[type="time"] {
+  display: block; width: 100%; margin-top: 4px; padding: 10px;
+  font-size: 1rem; border: 1px solid var(--border); border-radius: 8px; background: #fff;
+}
+.count { display: block; text-align: right; font-size: 0.8rem; color: var(--muted); font-weight: normal; }
+.error { display: block; color: var(--danger); font-size: 0.85rem; font-weight: 600; margin-top: 4px; }
+.buttons { display: flex; gap: 8px; }
+button {
+  padding: 10px 16px; font-size: 0.95rem; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--border); background: #fff; color: var(--text);
+}
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+button.danger { color: var(--danger); border-color: var(--danger); }
+.rule-list li {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding: 10px 0; border-top: 1px solid var(--border);
+}
+.rule-list li:first-child { border-top: none; }
+.info { display: flex; flex-direction: column; }
+.note { color: var(--muted); font-size: 0.8rem; text-align: center; }

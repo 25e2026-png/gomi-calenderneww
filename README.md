@@ -1,11 +1,26 @@
-<div align="center">
+# ゴミ出しカレンダー
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+ごみの種類・曜日・第何週・時刻を登録するだけで、「今日・明日に出すごみ」が分かる Web アプリです。
+日本で暮らす留学生向けの個人プロジェクト（React + Vite の静的な Web アプリ）。
 
-  <h1>Built with AI Studio</h2>
+## 機能
+- ごみ出しルールの登録・一覧・編集・削除
+- 「今日」「明日」に出すごみを自動で表示（曜日と、その月の第何週から計算）
+- 入力チェック（種類・曜日・第何週・時刻は必須、メモは30文字まで、電話番号やメールアドレスは入力できない）
+- 削除する前に確認を出す
+- データはブラウザの localStorage（キー名 `garbage`）に保存。他の端末では見えず、ブラウザのデータを消すと消える
+- 外部 API・サーバー側のコードは使わない
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 動かし方
+```bash
+npm install
+npm run dev      # 開発用
+npm run build    # dist/ に本番用ファイルを作る
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 公開（Cloudflare）
+- ビルドコマンド：`npm run build`
+- 出力ディレクトリ：`dist`
 
-</div>
+## 作者
+シェハン
